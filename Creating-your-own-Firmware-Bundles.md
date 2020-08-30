@@ -73,7 +73,7 @@
 - (e.g. The sha1 hash of the iOS 12.4 iBSS for the iPod7,1 is `47c05552272bb413d280a24b63bb6b76b3301f87`)
 
 ### `<*_PATCH>`
-- Replace `<*_PATCH>` with a patch created by [bsdiff](https://github.com/mendsley/bsdiff) between the unpatched and patched components.
+- Replace `<*_PATCH>` with a patch created by [bsdiff4](https://pypi.org/project/bsdiff4) between the unpatched and patched components.
 
 ----
 
@@ -90,8 +90,8 @@
 - Repack the patched iBSS file into an im4p file with img4tool or img4lib:
     - img4tool: `img4tool -c patched_ibss.im4p -t ibss ibss.pwn`.
     - img4lib: `img4 -i ibss.pwn -o patched_ibss.im4p -A -T ibss`.
-- Create a patch file with [bsdiff](https://github.com/mendsley/bsdiff):
-    - `bsdiff <stock iBSS im4p> patched_ibss.im4p <iBSS.patch>`.
+- Create a patch file with [bsdiff4](https://pypi.org/project/bsdiff4):
+    - `bsdiff4 <stock iBSS im4p> patched_ibss.im4p <iBSS.patch>`.
         - Replace `<stock iBSS im4p>` and `<iBSS.patch>` with their respective names.
 - Repeat with iBEC.
 
@@ -106,8 +106,8 @@
     - `python3 compareFiles.py kernel.raw kernel.patched`.
 - Use img4lib to apply the patch onto the stock kernelcache im4p:
     - `img4 -i <stock kernelcache image> -o kernelcache.release.*.patched -P kc.bpatch`.
-- Create a patch file using [bsdiff](https://github.com/mendsley/bsdiff):
-    - `bsdiff <stock kernelcache im4p> <patched kernelcache im4p> <kernelcache.patch>`
+- Create a patch file using [bsdiff4](https://pypi.org/project/bsdiff4):
+    - `bsdiff4 <stock kernelcache im4p> <patched kernelcache im4p> <kernelcache.patch>`
         - Replace `<stock kernelcache im4p>`, `<patched kernelcache im4p>`, and `<kernelcache.patch>` with their respective names.
 
 ### ASR
@@ -156,11 +156,10 @@
     - img4tool: `img4tool -c patched_ramdisk.im4p -t rdsk -d "0" patched_ramdisk.dmg`.
     - img4lib: `img4 -i patched_ramdisk.dmg -o patched_ramdisk.im4p -A -T rdsk -V "0"`.
         - Replace `<stock ramdisk dmg>` with the restore ramdisk `.dmg` in your IPSW.
-- Create a patch file using [bsdiff](https://github.com/mendsley/bsdiff):
-    - `bsdiff <stock ramdisk dmg> patched_ramdisk.dmg <ASR.patch>`.
+- Create a patch file using [bsdiff4](https://pypi.org/project/bsdiff4):
+    - `bsdiff4 <stock ramdisk dmg> patched_ramdisk.dmg <ASR.patch>`.
         - Replace `<stock ramdisk dmg>` and `<ASR.patch>` with their respective names.
         - Note: This will take quite a while (took 10-20mins for me), so just give it time until it finishes!
-            - If you get a segmentation fault while running `bsdiff`, then there's nothing you can do to fix it at the moment, as it's an issue with `bsdiff` itself.
 
 ## Note
 - Due to the fact that A9 devices with the same device identifier can have different bootchain components, they must be created differently.
