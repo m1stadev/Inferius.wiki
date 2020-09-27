@@ -30,22 +30,18 @@
     "files": {
         "ibss": {
             "file": "<IBSS_PATH>",
-            "sha1": "<IBSS_SHA1>",
             "patch": "<IBSS_PATCH>"
         },
         "ibec": {
             "file": "<IBEC_PATH>",
-            "sha1": "<IBEC_SHA1>",
             "patch": "<IBEC_PATCH>"
         },
         "ramdisk": {
             "file": "<RAMDISK_PATH>",
-            "sha1": "<RAMDISK_SHA1>",
             "patch": "<RAMDISK_PATCH>"
         },
         "kernelcache": {
             "file": "<KERNELCACHE_PATH>",
-            "sha1": "<KERNELCACHE_SHA1>",
             "patch": "<KERNELCACHE_PATCH>"
         }
     }
@@ -67,10 +63,6 @@
 ### `<*_PATH>`
 - Replace `<*_PATH>` with the path to where the file is on the IPSW.
 - (e.g. `<IBSS_PATH>` would be `Firmware/DFU/iBSS.*.RELEASE.im4p`)
-
-### `<*_SHA1>`
-- Replace `<*_SHA1>` with the sha1 hash of the unmodified file from the IPSW.
-- (e.g. The sha1 hash of the iOS 12.4 iBSS for the iPod7,1 is `47c05552272bb413d280a24b63bb6b76b3301f87`)
 
 ### `<*_PATCH>`
 - Replace `<*_PATCH>` with a patch created by [bsdiff4](https://pypi.org/project/bsdiff4) between the unpatched and patched components.
@@ -178,12 +170,10 @@
             "files": {
                 "ibss": {
                     "file": "<IBSS_PATH>",
-                    "sha1": "<IBSS_SHA1>",
                     "patch": "<IBSS_PATCH>"
                 },
                 "ibec": {
                     "file": "<IBEC_PATH>",
-                    "sha1": "<IBEC_SHA1>",
                     "patch": "<IBEC_PATCH>"
                 }
             }
@@ -193,12 +183,10 @@
             "files": {
                 "ibss": {
                     "file": "<IBSS_PATH>",
-                    "sha1": "<IBSS_SHA1>",
                     "patch": "<IBSS_PATCH>"
                 },
                 "ibec": {
                     "file": "<IBEC_PATH>",
-                    "sha1": "<IBEC_SHA1>",
                     "patch": "<IBEC_PATCH>"
                 }
             }
@@ -207,12 +195,10 @@
     "files": {
         "ramdisk": {
             "file": "<RAMDISK_PATH>",
-            "sha1": "<RAMDISK_SHA1>",
             "patch": "<RAMDISK_PATCH>"
         },
         "kernelcache": {
             "file": "<KERNELCACHE_PATH>",
-            "sha1": "<KERNELCACHE_SHA1>",
             "patch": "<KERNELCACHE_PATCH>"
         }
     }
