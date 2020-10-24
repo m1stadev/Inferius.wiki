@@ -117,7 +117,7 @@
 - Unmount the ramdisk:
     - `hdiutil detach ramdisk`
 #### Patching
-- There is no tool to patch ASR automatically, so it must be done in a disassembler. Instructions to patch ASR will not be given here.
+- Follow this [Patching ASR](https://github.com/marijuanARM/Inferius/wiki/Patching-ASR) guide.
 - After patching ASR, extract entitlements with `ldid` and resign the binary:
     - `ldid -e asr > entitlements.xml`
     - `ldid -Sentitlements.xml <patched ASR binary>`
