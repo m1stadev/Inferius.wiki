@@ -13,6 +13,7 @@
 [[/assets/load-asr-as-macho.png|load-asr-as-macho]]
 
 - Wait for IDA to finish autoanalysis on the ASR binary. It'll be finished when the bottom left corner of the window says `AU: idle`.
+
 [[/assets/autoanalysis-finished.png|autoanalysis-finished]]
 
 ## 2 - Patching
@@ -25,11 +26,13 @@
 [[/assets/text-view.png|text-view]]
 - You should see something similar to this. Write down the highlighted values somewhere.
     - For the rest of the guide, I'll be referring to the green highlighted text as `failed_loc`, and the purple-bluish highlighted text as `failed_loc_addr`.
+
 [[/assets/image-failed-loc.png|image-failed-loc]]
 - Open the text search window again, and search for `Image passed`.
 [[/assets/search-image-passed.png|search-image-passed]]
 - You should see something similar to this. Write down the highlighted values somewhere.
     - For the rest of the guide, I'll be referring to the pink highlighted text as `passed_loc`, and the orange highlighted text as `passed_loc_addr`.
+
 [[/assets/image-passed-loc.png|image-passed-loc]]
 - Search for `failed_loc`, but make sure to check `Find all occurrences` before searching.
 [[/assets/search-image-failed-loc.png|search-image-failed-loc]]
@@ -37,12 +40,15 @@
 [[/assets/all-image-failed-locs-occurrences.png|all-image-failed-locs-occurrences]]
 - You should see something similar to this. Write down the highlighted value somewhere.
     - For the rest of the guide, I'll be referring to the yellow highlighted text as `failed_ref_addr`, and the gray highlighted text as `failed_ref`.
+
 [[/assets/image-failed-ref.png|image-failed-ref]]
 - Highlight `failed_ref` and switch to the Hex View. This will show you the `failed_ref` instruction in hex. Write this down somewhere.
     - For the rest of the guide, I'll be referring to it as `failed_ref_hex`.
+
 [[/assets/image-failed-ref-hex.png|image-failed-ref-hex]]
 - Go to [this](https://www.calculator.net/hex-calculator.html) hex calculator. Change the operation to subtraction, and enter in `passed_loc_addr` and `failed_ref_addr` for the first and second values, respectively. Calculate the result, and write down the hex result somewhere.
     - For the rest of the guide, I'll be referring to it as `addr_result`.
+
 [[/assets/calculate-address-difference.png|calculate-address-difference]]
 - Go to [armconverter](https://armconverter.com), and click on the icon with 2 arrows to switch to hex -> arm.
 [[/assets/armconverter-toggle-mode.png|armconverter-toggle-mode]]
@@ -52,6 +58,7 @@
 [[/assets/image-failed-ref-opcode-to-hex.png|image-failed-ref-opcode-to-hex]]
 - Change the last value (that ends in `0x`) to `0xaddr_result`.
     - (e.g. If your `addr_result` was 6, change the last value to `0x6`)
+
 [[/assets/image-failed-ref-patched-opcode-to-hex.png|image-failed-ref-patched-opcode-to-hex]]
 - Write down the value under `ARM64`.
     - For the rest of the guide, I'll be referring to it as `hex_result`.
