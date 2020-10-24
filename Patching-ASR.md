@@ -70,3 +70,8 @@
 [[/assets/before-image-failed-ref-patch.png|before-image-failed-ref-patch]]
 - After:
 [[/assets/after-image-failed-ref-patch.png|after-image-failed-ref-patch]]
+
+- Don't forget to resign the binary with `ldid`, or else it won't be usable.
+    - `ldid -e asr > entitlements.xml`
+    - `ldid -Sentitlements.xml <patched ASR binary>`
+    - `rm entitlements.xml`

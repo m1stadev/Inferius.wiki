@@ -122,6 +122,7 @@
     - `ldid -e asr > entitlements.xml`
     - `ldid -Sentitlements.xml <patched ASR binary>`
         - Replace `<patched ASR binary>` with your patched ASR binary.
+    - `rm entitlements.xml`
 - Once you have patched ASR, extract a new ramdisk using img4tool or img4lib. This is what we will be using to create the patch between the stock and patched ramdisks:
     - img4tool: `img4tool -e -o patched_ramdisk.dmg <stock ramdisk dmg>`.
     - img4lib: `img4 -i <stock ramdisk dmg> -o patched_ramdisk.dmg`.
