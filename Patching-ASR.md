@@ -37,7 +37,7 @@
 [[/assets/image-passed-loc.png|image-passed-loc]]
 - Search for `failed_loc`, but make sure to check `Find all occurrences` before searching.
 [[/assets/search-image-failed-loc.png|search-image-failed-loc]]
-- You'll be taken to a view of all occurrences of `failed_loc`. Double click on the first result to go to the first occurrence.
+- You'll be taken to a view of all occurrences of `failed_loc`. We'll only be patching the first occurrence, so double click on the first result.
 [[/assets/all-image-failed-locs-occurrences.png|all-image-failed-locs-occurrences]]
 - You should see something similar to this. Write down the highlighted value somewhere.
     - For the rest of the guide, I'll be referring to the yellow highlighted text as `failed_ref_addr`, and the gray highlighted text as `failed_ref`.
