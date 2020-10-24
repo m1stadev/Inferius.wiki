@@ -118,7 +118,7 @@
     - `hdiutil detach ramdisk`
 #### Patching
 - Follow this [Patching ASR](https://github.com/marijuanARM/Inferius/wiki/Patching-ASR) guide.
-- After patching ASR, extract entitlements with `ldid` and resign the binary:
+- After patching ASR, extract entitlements with `ldid` and resign the binary if you haven't already:
     - `ldid -e asr > entitlements.xml`
     - `ldid -Sentitlements.xml <patched ASR binary>`
         - Replace `<patched ASR binary>` with your patched ASR binary.
