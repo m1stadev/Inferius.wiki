@@ -1,6 +1,5 @@
 # Patching ASR
 - This guide is an attempt to 'ELI5' patching a 64-bit ASR binary with IDA Pro.
-- Note: Make sure you're using `ida64`, NOT `ida`, as `ida` is only for diassembling 32-bit binaries.
 
 ## Requirements
 - IDA Pro 7.0 or higher
