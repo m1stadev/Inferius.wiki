@@ -1,3 +1,5 @@
+# This guide is out of date. Please don't use this, use [bundlegen](https://github.com/m1stadev/Inferius#inferius-bundle-generator) instead for now.
+
 # Patching ASR
 - This guide is an attempt to 'ELI5' patching a 64-bit ASR binary with IDA Pro.
 
