@@ -1,3 +1,5 @@
+# This guide is out of date. Please don't use this, use [bundlegen](https://github.com/m1stadev/Inferius#inferius-bundle-generator) instead for now.
+
 # Creating your own Firmware Bundles
 - Make sure to read through this whole page!
 
